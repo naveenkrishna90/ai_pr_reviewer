@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(set DATABASE_URL=postgresql://test:test@localhost:5432/test)",
+      "Bash(set SECRET_KEY=test-secret-key)",
+      "Bash(npm run type-check:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}
